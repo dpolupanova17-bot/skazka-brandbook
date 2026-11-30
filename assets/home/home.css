@@ -3392,6 +3392,7 @@ body.portal-menu-open { overflow: hidden; }
   display: grid;
   grid-template-columns: minmax(0, 1.12fr) minmax(360px, .88fr);
   gap: 14px;
+  align-items: start;
 }
 
 #page-home .park-zone-system {
@@ -3454,9 +3455,8 @@ body.portal-menu-open { overflow: hidden; }
   display: grid;
   grid-template-columns: 1fr;
   grid-template-rows: 1fr;
+  justify-items: center;
 }
-
-#page-home .park-navigation-photos .park-photo-slot img { object-position: center 46%; }
 
 #page-home .park-photo-slot {
   position: relative;
@@ -3535,7 +3535,26 @@ body.portal-menu-open { overflow: hidden; }
   font-size: 11px;
 }
 
-#page-home .park-navigation-photos .park-photo-slot { min-height: 100%; }
+#page-home .park-navigation-photos .park-photo-slot {
+  width: min(100%, 500px);
+  aspect-ratio: 2 / 3;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  cursor: default;
+}
+
+#page-home .park-navigation-photos .park-photo-slot:hover {
+  border-color: #bcd8e3;
+  background: #edf7fa;
+  transform: none;
+  outline: none;
+}
+
+#page-home .park-navigation-photos .park-photo-slot img {
+  object-fit: cover;
+  object-position: center;
+}
 #page-home .park-attraction-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 #page-home .park-attraction-gallery .park-photo-slot { min-height: 260px; }
 
@@ -3714,7 +3733,7 @@ body.portal-menu-open { overflow: hidden; }
   #page-home .park-chapter-head { grid-template-columns: 1fr; gap: 16px; }
   #page-home .park-zoning-layout { grid-template-columns: 1fr; }
   #page-home .park-navigation-photos { grid-template-columns: 1fr; grid-template-rows: 1fr; }
-  #page-home .park-navigation-photos .park-photo-slot { min-height: 420px; }
+  #page-home .park-navigation-photos .park-photo-slot { min-height: 0; }
   #page-home .park-uniform-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   #page-home .park-uniform-gallery .park-photo-slot,
   #page-home .park-uniform-gallery .park-photo-slot:nth-child(n + 5) { grid-column: auto; min-height: 230px; }
@@ -3736,7 +3755,7 @@ body.portal-menu-open { overflow: hidden; }
   #page-home .park-zone-system { padding: 16px; border-radius: 24px 8px 24px 8px; }
   #page-home .park-zone-palette { grid-template-columns: 1fr; }
   #page-home .park-navigation-photos { grid-template-columns: 1fr; grid-template-rows: 1fr; }
-  #page-home .park-navigation-photos .park-photo-slot { min-height: 340px; padding: 16px; }
+  #page-home .park-navigation-photos .park-photo-slot { min-height: 0; padding: 0; }
   #page-home .park-navigation-photos .park-photo-slot b { font-size: 12px; }
   #page-home .park-attraction-gallery,
   #page-home .park-uniform-gallery {
