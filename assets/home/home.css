@@ -3536,7 +3536,7 @@ body.portal-menu-open { overflow: hidden; }
 }
 
 #page-home .park-navigation-photos .park-photo-slot {
-  width: min(100%, 500px);
+  width: min(100%, 380px);
   aspect-ratio: 2 / 3;
   min-height: 0;
   margin: 0;
