@@ -3453,9 +3453,10 @@ body.portal-menu-open { overflow: hidden; }
 #page-home .park-navigation-photos {
   display: grid;
   grid-template-columns: 1fr;
-  grid-template-rows: 1fr 1fr;
-  gap: 10px;
+  grid-template-rows: 1fr;
 }
+
+#page-home .park-navigation-photos .park-photo-slot img { object-position: center 46%; }
 
 #page-home .park-photo-slot {
   position: relative;
@@ -3712,8 +3713,8 @@ body.portal-menu-open { overflow: hidden; }
   #page-home .park-brand-shell { width: min(100% - 40px, 1640px); }
   #page-home .park-chapter-head { grid-template-columns: 1fr; gap: 16px; }
   #page-home .park-zoning-layout { grid-template-columns: 1fr; }
-  #page-home .park-navigation-photos { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; }
-  #page-home .park-navigation-photos .park-photo-slot { min-height: 220px; }
+  #page-home .park-navigation-photos { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+  #page-home .park-navigation-photos .park-photo-slot { min-height: 420px; }
   #page-home .park-uniform-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   #page-home .park-uniform-gallery .park-photo-slot,
   #page-home .park-uniform-gallery .park-photo-slot:nth-child(n + 5) { grid-column: auto; min-height: 230px; }
@@ -3734,8 +3735,8 @@ body.portal-menu-open { overflow: hidden; }
   #page-home .park-chapter-head p { font-size: 15px; }
   #page-home .park-zone-system { padding: 16px; border-radius: 24px 8px 24px 8px; }
   #page-home .park-zone-palette { grid-template-columns: 1fr; }
-  #page-home .park-navigation-photos { grid-template-columns: 1fr 1fr; grid-template-rows: 1fr; }
-  #page-home .park-navigation-photos .park-photo-slot { min-height: 185px; padding: 16px; }
+  #page-home .park-navigation-photos { grid-template-columns: 1fr; grid-template-rows: 1fr; }
+  #page-home .park-navigation-photos .park-photo-slot { min-height: 340px; padding: 16px; }
   #page-home .park-navigation-photos .park-photo-slot b { font-size: 12px; }
   #page-home .park-attraction-gallery,
   #page-home .park-uniform-gallery {
