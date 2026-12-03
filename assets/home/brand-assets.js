@@ -185,6 +185,14 @@ window.SKAZKA_BRAND_ASSETS = {
           { name: 'Telemagenta', hex: '#D32D6B', rgb: '211 · 45 · 107', cmyk: '13 · 96 · 37 · 0', dark: true },
           { name: 'Carmine', hex: '#B31E31', rgb: '179 · 30 · 49', cmyk: '21 · 100 · 86 · 12', dark: true }
         ]
+      },
+      {
+        name: 'Тематические парки',
+        colors: [
+          { name: 'Основной', hex: '#00B453', rgb: '0 · 180 · 83', cmyk: '76 · 0 · 84 · 0' },
+          { name: 'Фоновый · тёплый бежевый', hex: '#F8E4B0', rgb: '248 · 228 · 176', cmyk: 'Требует подтверждения' },
+          { name: 'Текстовый', hex: '#222222', rgb: '33 · 33 · 33', cmyk: '74 · 64 · 60 · 78', dark: true }
+        ]
       }
     ],
     sources: [
