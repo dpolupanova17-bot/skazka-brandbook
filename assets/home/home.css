@@ -3388,6 +3388,8 @@ body.portal-menu-open { overflow: hidden; }
   font-family: 'PT Root UI', Arial, sans-serif;
 }
 
+#page-home .park-uniform-intro p + p { margin-top: 10px; }
+
 #page-home .park-zoning-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.12fr) minmax(360px, .88fr);
@@ -3560,16 +3562,95 @@ body.portal-menu-open { overflow: hidden; }
 
 #page-home .park-uniform-gallery {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 1.8vw, 26px);
+}
+
+#page-home .park-uniform-catalog + .park-uniform-catalog {
+  margin-top: clamp(44px, 4.5vw, 70px);
+}
+
+#page-home .park-uniform-season {
+  margin: 0 0 20px;
+  color: #222;
+  font: 700 clamp(28px, 2.4vw, 38px)/1 'Bebas Neue', Arial, sans-serif;
+  letter-spacing: -.01em;
+}
+
+#page-home .park-uniform-card {
+  min-width: 0;
+  margin: 0;
+}
+
+#page-home .park-uniform-media,
+#page-home .park-uniform-placeholder {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+}
+
+#page-home .park-uniform-media {
+  display: grid;
+  place-items: center;
+  background: #fff;
+}
+
+#page-home .park-uniform-media img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+}
+
+#page-home .park-uniform-card figcaption {
+  margin-top: 15px;
+}
+
+#page-home .park-uniform-card strong,
+#page-home .park-uniform-card figcaption span {
+  display: block;
+}
+
+#page-home .park-uniform-card strong {
+  color: #222;
+  font-size: clamp(14px, 1.1vw, 17px);
+  line-height: 1.28;
+}
+
+#page-home .park-uniform-card figcaption span {
+  margin-top: 5px;
+  color: #65747c;
+  font-size: clamp(12px, .9vw, 14px);
+  line-height: 1.35;
+}
+
+#page-home .park-uniform-placeholder {
+  display: grid;
+  place-items: center;
+  align-content: center;
   gap: 10px;
+  border: 1px dashed #9dcbdc;
+  color: #4d6d7a;
+  text-align: center;
 }
 
-#page-home .park-uniform-gallery .park-photo-slot {
-  grid-column: span 3;
-  min-height: 250px;
+#page-home .park-uniform-placeholder span {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #9dcbdc;
+  border-radius: 50%;
+  color: #238fbd;
+  font-size: 25px;
+  line-height: 1;
 }
 
-#page-home .park-uniform-gallery .park-photo-slot:nth-child(n + 5) { grid-column: span 4; }
+#page-home .park-uniform-placeholder b {
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+#page-home .park-uniform-card--empty figcaption { opacity: .62; }
 
 #page-home .park-badge-block {
   display: grid;
@@ -3734,10 +3815,7 @@ body.portal-menu-open { overflow: hidden; }
   #page-home .park-zoning-layout { grid-template-columns: 1fr; }
   #page-home .park-navigation-photos { grid-template-columns: 1fr; grid-template-rows: 1fr; }
   #page-home .park-navigation-photos .park-photo-slot { min-height: 0; }
-  #page-home .park-uniform-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  #page-home .park-uniform-gallery .park-photo-slot,
-  #page-home .park-uniform-gallery .park-photo-slot:nth-child(n + 5) { grid-column: auto; min-height: 230px; }
-  #page-home .park-uniform-gallery .park-photo-slot:last-child { grid-column: 2 / span 2; }
+  #page-home .park-uniform-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #page-home .park-communications-groups { gap: 22px; }
   #page-home .park-communications-gallery { gap: 10px; }
 }
@@ -3757,8 +3835,7 @@ body.portal-menu-open { overflow: hidden; }
   #page-home .park-navigation-photos { grid-template-columns: 1fr; grid-template-rows: 1fr; }
   #page-home .park-navigation-photos .park-photo-slot { min-height: 0; padding: 0; }
   #page-home .park-navigation-photos .park-photo-slot b { font-size: 12px; }
-  #page-home .park-attraction-gallery,
-  #page-home .park-uniform-gallery {
+  #page-home .park-attraction-gallery {
     grid-auto-flow: column;
     grid-template-columns: none;
     grid-template-rows: 1fr;
@@ -3771,10 +3848,14 @@ body.portal-menu-open { overflow: hidden; }
   #page-home .park-attraction-gallery { grid-auto-columns: minmax(245px, 78vw); }
   #page-home .park-attraction-gallery .park-photo-slot { min-height: 190px; padding: 18px; scroll-snap-align: start; }
   #page-home .park-attraction-gallery .park-photo-slot:last-child { grid-column: auto; }
-  #page-home .park-uniform-gallery { grid-auto-columns: minmax(154px, 47vw); }
-  #page-home .park-uniform-gallery .park-photo-slot,
-  #page-home .park-uniform-gallery .park-photo-slot:nth-child(n + 5) { grid-column: auto; min-height: 205px; padding: 16px; scroll-snap-align: start; }
-  #page-home .park-uniform-gallery .park-photo-slot:last-child { grid-column: auto; min-height: 205px; }
+  #page-home .park-uniform-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 10px; }
+  #page-home .park-uniform-season { margin-bottom: 16px; }
+  #page-home .park-uniform-card figcaption { margin-top: 10px; }
+  #page-home .park-uniform-card strong { font-size: 13px; }
+  #page-home .park-uniform-card figcaption span { font-size: 11px; }
+  #page-home .park-uniform-placeholder { gap: 7px; }
+  #page-home .park-uniform-placeholder span { width: 34px; height: 34px; font-size: 21px; }
+  #page-home .park-uniform-placeholder b { font-size: 11px; }
   #page-home .park-badge-block {
     grid-template-columns: 1fr;
     gap: 16px;
