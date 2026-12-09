@@ -3571,6 +3571,10 @@ body.portal-menu-open { overflow: hidden; }
   gap: clamp(14px, 1.8vw, 26px);
 }
 
+#page-home .park-uniform-catalog[aria-labelledby="park-uniform-cold-title"] .park-uniform-gallery {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
 #page-home .park-uniform-catalog + .park-uniform-catalog {
   margin-top: clamp(44px, 4.5vw, 70px);
 }
@@ -3813,6 +3817,12 @@ body.portal-menu-open { overflow: hidden; }
 .park-photo-dialog-close:hover,
 .park-photo-dialog-close:focus-visible { background: #34b4e8; outline: 3px solid rgba(52, 180, 232, .25); outline-offset: 3px; }
 
+@media (max-width: 1280px) and (min-width: 1081px) {
+  #page-home .park-uniform-catalog[aria-labelledby="park-uniform-cold-title"] .park-uniform-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1080px) {
   #page-home .park-brand-shell { width: min(100% - 40px, 1640px); }
   #page-home .park-chapter-head { grid-template-columns: 1fr; gap: 16px; }
@@ -3820,6 +3830,9 @@ body.portal-menu-open { overflow: hidden; }
   #page-home .park-navigation-photos { grid-template-columns: 1fr; grid-template-rows: 1fr; justify-items: center; }
   #page-home .park-navigation-photos .park-photo-slot { min-height: 0; }
   #page-home .park-uniform-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #page-home .park-uniform-catalog[aria-labelledby="park-uniform-cold-title"] .park-uniform-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   #page-home .park-communications-groups { gap: 22px; }
   #page-home .park-communications-gallery { gap: 10px; }
 }
