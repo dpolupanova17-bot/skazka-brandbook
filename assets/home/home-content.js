@@ -20,9 +20,9 @@ window.SKAZKA_HOME_CONTENT = {
         position: 'center 56%'
       },
       {
-        src: 'assets/home/images/park-guests.jpg',
-        alt: 'Гости на прогулочной аллее парка «Сказка»',
-        position: 'center 62%'
+        src: 'assets/home/images/park-guests.jpg?v=20261209-1',
+        alt: 'Панорама парка «Сказка» с колесом обозрения и аттракционами',
+        position: 'center center'
       }
     ]
   },
