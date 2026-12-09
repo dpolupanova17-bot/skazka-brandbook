@@ -1156,23 +1156,8 @@ body.portal-menu-open { overflow: hidden; }
   border-radius: 0;
 }
 
-.portal-about .about-leisure-media {
-  min-height: clamp(118px, 12vw, 190px);
-  display: grid;
-  place-items: center;
-  padding: 16px;
-  border: 1px dashed rgba(34, 34, 34, .28);
-  border-radius: 20px;
-  background: rgba(255, 255, 255, .5);
-  color: rgba(34, 34, 34, .5);
-  font-size: 11px;
-  letter-spacing: .06em;
-  text-align: center;
-  text-transform: uppercase;
-}
-
 .portal-about .about-leisure-item h4 {
-  margin-top: 5px;
+  margin-top: 0;
   color: var(--portal-ink);
   font: 700 clamp(28px, 2.6vw, 42px)/.94 'Bebas Neue', Impact, sans-serif;
 }

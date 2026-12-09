@@ -154,16 +154,11 @@
     about.leisure.forEach((item) => {
       const article = document.createElement('article');
       article.className = 'about-leisure-item';
-      const media = document.createElement('div');
       const heading = document.createElement('h4');
       const description = document.createElement('p');
-      media.className = 'about-leisure-media';
-      media.setAttribute('role', 'img');
-      media.setAttribute('aria-label', item.placeholder);
-      media.textContent = item.placeholder;
       heading.textContent = item.title;
       description.textContent = item.text;
-      article.append(media, heading, description);
+      article.append(heading, description);
       leisureGallery.append(article);
     });
 
