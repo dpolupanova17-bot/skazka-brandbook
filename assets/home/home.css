@@ -90,21 +90,21 @@ body.portal-menu-open { overflow: hidden; }
 
 .portal-logo {
   justify-self: center;
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: clamp(220px, 14vw, 260px);
   height: 78px;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .portal-logo img {
-  position: absolute;
-  top: -124px;
-  left: 50%;
+  position: static;
   display: block;
-  width: 320px;
-  height: 320px;
-  max-width: none;
-  transform: translateX(-50%);
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  transform: none;
 }
 
 .portal-menu-panel {
@@ -669,7 +669,6 @@ body.portal-menu-open { overflow: hidden; }
   .portal-menu-button > span:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .portal-menu-icon { width: 40px; height: 40px; }
   .portal-logo { width: 176px; height: 54px; }
-  .portal-logo img { top: -86px; width: 220px; height: 220px; }
   .portal-menu-panel { padding: 104px 20px 40px; align-items: start; }
   .portal-menu-panel nav { margin-top: 10vh; }
   .portal-menu-panel a {
