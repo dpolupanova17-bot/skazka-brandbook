@@ -3557,9 +3557,6 @@ body.portal-menu-open { overflow: hidden; }
   object-fit: cover;
   object-position: center;
 }
-#page-home .park-attraction-gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-#page-home .park-attraction-gallery .park-photo-slot { min-height: 260px; }
-
 #page-home .park-uniform-gallery {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -3834,19 +3831,6 @@ body.portal-menu-open { overflow: hidden; }
   #page-home .park-navigation-photos { grid-template-columns: 1fr; grid-template-rows: 1fr; }
   #page-home .park-navigation-photos .park-photo-slot { min-height: 0; padding: 0; }
   #page-home .park-navigation-photos .park-photo-slot b { font-size: 12px; }
-  #page-home .park-attraction-gallery {
-    grid-auto-flow: column;
-    grid-template-columns: none;
-    grid-template-rows: 1fr;
-    overflow-x: auto;
-    padding: 3px 3px 10px;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: thin;
-    scrollbar-color: #9dcbdc transparent;
-  }
-  #page-home .park-attraction-gallery { grid-auto-columns: minmax(245px, 78vw); }
-  #page-home .park-attraction-gallery .park-photo-slot { min-height: 190px; padding: 18px; scroll-snap-align: start; }
-  #page-home .park-attraction-gallery .park-photo-slot:last-child { grid-column: auto; }
   #page-home .park-uniform-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 10px; }
   #page-home .park-uniform-season { margin-bottom: 16px; }
   #page-home .park-uniform-card figcaption { margin-top: 10px; }
@@ -3924,12 +3908,6 @@ body.portal-menu-open { overflow: hidden; }
 
 #page-home .park-brand-section {
   background: #e6f4fd;
-}
-
-#page-home .park-attractions {
-  background: #fff;
-  box-shadow: 0 0 0 100vmax #fff;
-  clip-path: inset(0 -100vmax);
 }
 
 #page-home .park-zone-system,
