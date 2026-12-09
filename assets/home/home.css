@@ -1333,9 +1333,6 @@ body.portal-menu-open { overflow: hidden; }
     font-size: clamp(36px, 11vw, 48px);
     white-space: normal;
   }
-  .portal-about .about-leisure-media {
-    min-height: 110px;
-  }
   .portal-about .about-development-head h3 {
     display: block;
     font-size: clamp(56px, 18vw, 84px);
