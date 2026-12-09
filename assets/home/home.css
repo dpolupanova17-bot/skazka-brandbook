@@ -270,9 +270,17 @@ body.portal-menu-open { overflow: hidden; }
   color: #fff;
   font-size: 20px;
   cursor: pointer;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
   transition: background-color .2s ease, border-color .2s ease;
 }
-.portal-slider-buttons button:hover { background: var(--portal-blue); border-color: var(--portal-blue); }
+.portal-slider-buttons button:active { background: rgba(52, 180, 232, .48); border-color: var(--portal-blue); }
+.portal-slider-buttons button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+@media (hover: hover) and (pointer: fine) {
+  .portal-slider-buttons button:hover { background: var(--portal-blue); border-color: var(--portal-blue); }
+}
 
 .portal-about {
   --about-gutter: clamp(22px, 5.5vw, 104px);
