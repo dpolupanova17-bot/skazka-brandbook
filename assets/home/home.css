@@ -3585,13 +3585,12 @@ body.portal-menu-open { overflow: hidden; }
 #page-home .park-uniform-media,
 #page-home .park-uniform-placeholder {
   width: 100%;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 7 / 6;
 }
 
 #page-home .park-uniform-media {
   display: grid;
   place-items: center;
-  background: #fff;
 }
 
 #page-home .park-uniform-media img {
