@@ -30,10 +30,6 @@
   const slideElements = slides.map((slide, index) => {
     const figure = document.createElement('figure');
     figure.className = `portal-slide${index === 0 ? ' is-active' : ''}`;
-    if (slide.variant) figure.classList.add(`portal-slide--${slide.variant}`);
-    if (slide.variant === 'panorama') {
-      figure.style.setProperty('--portal-slide-image', `url("${slide.src}")`);
-    }
     figure.setAttribute('aria-hidden', String(index !== 0));
     const image = document.createElement('img');
     image.src = slide.src;
@@ -42,7 +38,16 @@
     image.decoding = 'async';
     image.loading = index === 0 ? 'eager' : 'lazy';
     if (index === 0) image.fetchPriority = 'high';
-    figure.append(image);
+    if (slide.mobileSrc) {
+      const picture = document.createElement('picture');
+      const mobileSource = document.createElement('source');
+      mobileSource.media = '(max-width: 640px)';
+      mobileSource.srcset = slide.mobileSrc;
+      picture.append(mobileSource, image);
+      figure.append(picture);
+    } else {
+      figure.append(image);
+    }
     slidesRoot.append(figure);
     return figure;
   });

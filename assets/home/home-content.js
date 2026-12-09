@@ -11,19 +11,21 @@ window.SKAZKA_HOME_CONTENT = {
     slides: [
       {
         src: 'assets/home/images/park-panorama.jpg',
+        mobileSrc: 'assets/home/images/mobile/hero-mobile-01.png',
         alt: 'Панорама аттракционов парка «Сказка» в летний день',
         position: 'center 62%'
       },
       {
         src: 'assets/home/images/park-attractions.jpg',
+        mobileSrc: 'assets/home/images/mobile/hero-mobile-02.png',
         alt: 'Аттракционы и зелёные пространства парка «Сказка»',
         position: 'center 56%'
       },
       {
         src: 'assets/home/images/park-guests.jpg?v=20261209-1',
+        mobileSrc: 'assets/home/images/mobile/hero-mobile-03.png',
         alt: 'Панорама парка «Сказка» с колесом обозрения и аттракционами',
-        position: 'center center',
-        variant: 'panorama'
+        position: 'center center'
       }
     ]
   },
