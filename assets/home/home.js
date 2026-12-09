@@ -30,6 +30,10 @@
   const slideElements = slides.map((slide, index) => {
     const figure = document.createElement('figure');
     figure.className = `portal-slide${index === 0 ? ' is-active' : ''}`;
+    if (slide.variant) figure.classList.add(`portal-slide--${slide.variant}`);
+    if (slide.variant === 'panorama') {
+      figure.style.setProperty('--portal-slide-image', `url("${slide.src}")`);
+    }
     figure.setAttribute('aria-hidden', String(index !== 0));
     const image = document.createElement('img');
     image.src = slide.src;

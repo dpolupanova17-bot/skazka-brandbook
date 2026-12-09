@@ -686,6 +686,31 @@ body.portal-menu-open { overflow: hidden; }
     font-size: 9px;
   }
   .portal-hero { padding: 112px 18px 28px !important; }
+  .portal-slide--panorama { background: #17425d; }
+  .portal-slide--panorama::before {
+    content: '';
+    position: absolute;
+    inset: -28px;
+    background-image: var(--portal-slide-image);
+    background-position: center;
+    background-size: cover;
+    filter: blur(20px);
+    opacity: .64;
+    transform: scale(1.1);
+  }
+  .portal-slide--panorama img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 130%;
+    height: auto;
+    max-width: none;
+    object-fit: contain;
+    transform: translate(-50%, -50%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 12%, #000 88%, transparent 100%);
+  }
+  .portal-slide--panorama::after { z-index: 1; }
   .portal-hero h1 { max-width: 760px; font-size: clamp(58px, 18vw, 88px); line-height: .94; }
   .portal-eyebrow { max-width: 270px; font-size: 11px; line-height: 1.45; }
   .portal-eyebrow::before { width: 28px; }

@@ -22,7 +22,8 @@ window.SKAZKA_HOME_CONTENT = {
       {
         src: 'assets/home/images/park-guests.jpg?v=20261209-1',
         alt: 'Панорама парка «Сказка» с колесом обозрения и аттракционами',
-        position: 'center center'
+        position: 'center center',
+        variant: 'panorama'
       }
     ]
   },
