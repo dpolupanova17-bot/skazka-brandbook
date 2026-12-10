@@ -3144,11 +3144,13 @@ body.portal-menu-open { overflow: hidden; }
 
 @media (max-width: 760px) {
   #page-home .brand-style-shell { width: min(100% - 32px, 1640px); }
+  #page-home .brand-style-head,
+  #page-home .style-chapter { scroll-margin-top: 72px; }
   #page-home .brand-style-head h2 { font-size: clamp(64px, 20vw, 100px); }
   #page-home .brand-style-nav { top: 68px; display: flex; overflow-x: auto; scrollbar-width: none; }
   #page-home .brand-style-nav::-webkit-scrollbar { display: none; }
   #page-home .brand-style-nav a { min-width: 122px; flex: 1 0 auto; }
-  #page-home .style-chapter { scroll-margin-top: 142px; padding: 56px 0; }
+  #page-home .style-chapter { padding: 56px 0; }
   #page-home .style-chapter-head h3 { font-size: clamp(58px, 19vw, 86px); }
   #page-home .style-logo-layout { grid-template-columns: 1fr; }
   #page-home .logo-workbench { width: min(100%, 520px); margin-inline: auto; }
