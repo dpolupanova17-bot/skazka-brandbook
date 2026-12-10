@@ -279,10 +279,12 @@ body.portal-menu-open { overflow: hidden; }
   transition: background-color .2s ease, border-color .2s ease;
 }
 .portal-slider-buttons button::before {
-  content: '→';
+  content: '';
   display: block;
-  font: 400 25px/1 Arial, sans-serif;
-  transform-origin: center;
+  width: 28px;
+  height: 28px;
+  background: center / 28px 28px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 16h22M20 9l7 7-7 7' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  transform-origin: 50% 50%;
 }
 .portal-slider-buttons button[data-slide-prev]::before { transform: rotate(180deg); }
 .portal-slider-buttons button:active { background: rgba(52, 180, 232, .48); border-color: var(--portal-blue); }
