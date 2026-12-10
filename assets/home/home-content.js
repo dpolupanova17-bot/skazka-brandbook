@@ -86,6 +86,8 @@ window.SKAZKA_HOME_CONTENT = {
         label: 'экстремальных аттракционов',
         note: 'больше, чем в любом другом парке развлечений России'
       },
+      image: 'assets/home/images/extreme-attraction-rollercoaster.jpg?v=20261210-1',
+      imageAlt: 'Экстремальный аттракцион парка «Сказка» с зелёной трассой',
       placeholder: 'Фото экстремального аттракциона'
     }
   }

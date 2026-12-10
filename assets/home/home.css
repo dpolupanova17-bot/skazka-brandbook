@@ -1306,6 +1306,24 @@ body.portal-menu-open { overflow: hidden; }
   text-transform: uppercase;
 }
 
+.portal-about .about-development-media.has-photo {
+  min-height: 0;
+  aspect-ratio: 3 / 2;
+  align-self: center;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: #222;
+}
+
+.portal-about .about-development-media.has-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
 @media (max-width: 1050px) {
   .portal-about .about-stats {
     grid-template-columns: repeat(2, minmax(0, 1fr));

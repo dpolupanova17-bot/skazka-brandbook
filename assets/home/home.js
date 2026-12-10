@@ -226,8 +226,19 @@
     }
 
     const developmentMedia = aboutSection.querySelector('[data-development-media]');
-    developmentMedia.setAttribute('aria-label', development.placeholder);
-    developmentMedia.textContent = development.placeholder;
+    if (development.image) {
+      const developmentImage = document.createElement('img');
+      developmentImage.src = development.image;
+      developmentImage.alt = development.imageAlt || '';
+      developmentImage.loading = 'lazy';
+      developmentImage.decoding = 'async';
+      developmentMedia.classList.add('has-photo');
+      developmentMedia.removeAttribute('role');
+      developmentMedia.replaceChildren(developmentImage);
+    } else {
+      developmentMedia.setAttribute('aria-label', development.placeholder);
+      developmentMedia.textContent = development.placeholder;
+    }
 
     aboutSection.classList.add('is-enhanced');
     const revealItems = [...aboutSection.querySelectorAll('.about-reveal')];
